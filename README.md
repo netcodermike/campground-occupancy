@@ -19,3 +19,7 @@ Provide ISO dates with arrival inclusive and checkout exclusive. Each booking us
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `excessSiteNights`
+
+Sums bookings beyond capacity across all nights, excluding checkout dates. Input files can use UTF-8 with or without a byte order mark.
